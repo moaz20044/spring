@@ -75,6 +75,25 @@ The project provides basic functionality for managing users, products, orders, a
 | PUT | `/order/edit_qununntiy/{id}/{itmes}` | Update item quantity |
 
 ## 🗄️ Database Relationships
+🗄️ Database Relationships
+
+The project uses MySQL with Spring Data JPA to manage the following entities:
+
+User: Represents registered users.
+
+Product: Represents products available in the store.
+
+Order: Represents customer orders.
+
+OrderItem: Represents products and their quantities within an order.
+
+Entity Relationships
+
+One User can have multiple Orders.
+
+One Order can contain multiple OrderItems.
+
+One Product can be associated with multiple OrderItems.
 
 The project uses MySQL with Spring Data JPA to manage the following entities:
 
